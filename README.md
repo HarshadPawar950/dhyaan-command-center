@@ -52,7 +52,7 @@ npm start        # or: npm run dev
 
 ## Status
 
-This was the company's first internal system. In Oct 2026 the CRM side was rebuilt in Laravel, and I'm working on that as a Full-Stack Developer. This repo is a snapshot of the Node.js version: the production config and all company data are not included.
+This was the company's first internal system. In Oct 2026 the CRM side was rebuilt in Laravel, which I built as a Full-Stack Developer (Oct – Dec 2026). This repo is a snapshot of the Node.js version: the production config and all company data are not included.
 
 ## How it was built
 
